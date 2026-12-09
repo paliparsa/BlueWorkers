@@ -1,1 +1,1 @@
-{"description":"Blue Worker panel for Cloudflare Workers with automatic D1 provisioning","devDependencies":{"wrangler":"^4.0.0"},"name":"blue-worker","private":true,"scripts":{"check":"node --check Source.js","deploy":"wrangler deploy","dev":"wrangler dev"},"version":"1.45.0"}
+{"description":"Blue Worker panel for Cloudflare Workers with automatic D1 provisioning","devDependencies":{"wrangler":"^4.0.0"},"name":"blue-worker","private":true,"scripts":{"check":"node --check Source.js","deploy":"wrangler deploy","dev":"wrangler dev"},"version":"1.46.0"}
